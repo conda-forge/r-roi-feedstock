@@ -3,7 +3,7 @@
 
 package:
   name: r-roi
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3e884b711aa0519b6d416f924795b57ebb073ab6f9cfcc3410ed15d92f20197d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
